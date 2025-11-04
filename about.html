@@ -1,0 +1,63 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Pixel Pulse</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title"><a href="index.html">Pixel Pulse</a></h1>
+      <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section>
+      <h2>About Pixel Pulse</h2>
+      <p>Pixel Pulse is a small independent review site focusing on clear, accessible opinions for busy gamers. We aim to provide:</p>
+      <ul>
+        <li>Quick-read reviews (3–5 minutes)</li>
+        <li>Feature lists and pros/cons for each game</li>
+        <li>Visible accessibility notes (controls, subtitles, difficulty)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Our Team</h3>
+      <ul>
+        <li><strong>Alex Rivera</strong> — Lead reviewer & site editor</li>
+        <li><strong>Sam Patel</strong> — Contributor (multiplayer & indie specialist)</li>
+        <li><strong>Jordan Lee</strong> — Tech & accessibility reviewer</li>
+      </ul>
+
+      <p class="muted">Want to join or contribute? Use the contact form on the Contact page.</p>
+    </section>
+
+    <section>
+      <h3>Mission & Accessibility</h3>
+      <p>Our mission is to recommend great games and share honest opinions. We follow accessibility best practices: alt text on images, clear headings, and descriptive link text to help screen reader users.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year-about"></span> Pixel Pulse</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year-about').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

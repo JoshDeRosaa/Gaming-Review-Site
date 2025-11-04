@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Games — Pixel Pulse</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title"><a href="index.html">Pixel Pulse</a></h1>
+      <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="games.html" aria-current="page">Games</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section>
+      <h2>Curated Games</h2>
+      <p>Below is a curated list of titles we recently reviewed. Click a title to jump to the full review on the Reviews page.</p>
+
+      <ul>
+        <li><a href="reviews.html#stellar-frontier">Stellar Frontier</a> — Space sim with narrative exploration</li>
+        <li><a href="reviews.html#neon-drift">Neon Drift</a> — Arcade racing, high replayability</li>
+        <li><a href="reviews.html#garden-keepers">Garden Keepers</a> — Calm co-op farming</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="comparison">
+      <h3 id="comparison">Quick Comparison Table</h3>
+      <p class="muted">Compare key specs at a glance.</p>
+
+      <table class="comparison" summary="Comparison of three games by genre, play-style, platform, and score">
+        <caption class="sr-only">Game comparison table (genre, players, platforms, rating)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Game</th>
+            <th scope="col">Genre</th>
+            <th scope="col">Players</th>
+            <th scope="col">Platforms</th>
+            <th scope="col">Pixel Pulse Score</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><a href="reviews.html#stellar-frontier">Stellar Frontier</a></th>
+            <td>Exploration / RPG</td>
+            <td>Single-player</td>
+            <td>PC, Console</td>
+            <td>8.7 / 10</td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="reviews.html#neon-drift">Neon Drift</a></th>
+            <td>Racing</td>
+            <td>1-8 local/online</td>
+            <td>PC, Console</td>
+            <td>7.9 / 10</td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="reviews.html#garden-keepers">Garden Keepers</a></th>
+            <td>Simulation / Co-op</td>
+            <td>1-4</td>
+            <td>PC, Switch</td>
+            <td>8.1 / 10</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year-games"></span> Pixel Pulse</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year-games').textContent = new Date().getFullYear();</script>
+</body>
+</html>

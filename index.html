@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pixel Pulse — Home</title>
+  <meta name="description" content="Pixel Pulse — concise, clean game reviews, recommendations, and community picks." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <h1 class="site-title">Pixel Pulse</h1>
+      <p class="site-tag">Clean, concise game reviews & recommendations</p>
+      <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main" role="main">
+    <section aria-labelledby="welcome">
+      <h2 id="welcome">Welcome to Pixel Pulse</h2>
+      <p>We publish concise, honest reviews and comparisons to help players choose their next favorite game. Below are our recent highlights.</p>
+    </section>
+
+    <section aria-labelledby="highlights" class="cards">
+      <h3 id="highlights">Featured Reviews</h3>
+
+      <article class="card">
+        <img src="https://via.placeholder.com/400x200?text=Game+Cover+1" alt="Cover art for Stellar Frontier" />
+        <h4>Stellar Frontier</h4>
+        <p class="muted">Space exploration, emergent storytelling. — <a href="reviews.html#stellar-frontier">Read review</a></p>
+      </article>
+
+      <article class="card">
+        <img src="https://via.placeholder.com/400x200?text=Game+Cover+2" alt="Cover art for Neon Drift" />
+        <h4>Neon Drift</h4>
+        <p class="muted">Fast-paced racing with a synthwave soundtrack. — <a href="reviews.html#neon-drift">Read review</a></p>
+      </article>
+
+      <article class="card">
+        <img src="https://via.placeholder.com/400x200?text=Game+Cover+3" alt="Cover art for Garden Keepers" />
+        <h4>Garden Keepers</h4>
+        <p class="muted">Relaxing co-op farming sim. — <a href="reviews.html#garden-keepers">Read review</a></p>
+      </article>
+    </section>
+
+    <section aria-labelledby="why" class="content-block">
+      <h3 id="why">Why Pixel Pulse?</h3>
+      <ul>
+        <li>Short, honest reviews (3–5 minute read)</li>
+        <li>Clear pros & cons lists</li>
+        <li>Comparison table for similar titles</li>
+        <li>Community rating and multimedia highlights</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="updates" class="content-block">
+      <h3 id="updates">Latest News</h3>
+      <ol>
+        <li>New review published: <strong>Stellar Frontier</strong></li>
+        <li>Monthly community poll open: vote on the best indie of the year</li>
+        <li>Podcast episode: The design of immersive worlds (link on Reviews page)</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Pixel Pulse — Built with semantic HTML & CSS. <a href="contact.html">Contact</a></p>
+      <p class="small">External resources: <a href="https://www.ign.com" target="_blank" rel="noopener noreferrer">IGN</a>, <a href="https://www.pcgamer.com" target="_blank" rel="noopener noreferrer">PC Gamer</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // small script to set the year dynamically
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+

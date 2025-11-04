@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reviews — Pixel Pulse</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title"><a href="index.html">Pixel Pulse</a></h1>
+      <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="reviews.html" aria-current="page">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section id="stellar-frontier" aria-labelledby="sf-title">
+      <h2 id="sf-title">Stellar Frontier — Review</h2>
+      <img src="https://via.placeholder.com/800x350?text=Stellar+Frontier" alt="Stellar Frontier cover art" />
+      <p><strong>Score:</strong> 8.7 / 10</p>
+
+      <h3>Quick Pros & Cons</h3>
+      <ul>
+        <li>+ Beautiful, expansive worlds to explore</li>
+        <li>+ Emergent storytelling keeps gameplay fresh</li>
+        <li>- Occasional balancing issues with resource systems</li>
+      </ul>
+
+      <h3>Summary</h3>
+      <p>Stellar Frontier shines in world design and atmosphere. Exploration is rewarding and the narrative fragments are well placed. If you enjoy slow-burn space sims, this is worth your time.</p>
+    </section>
+
+    <section id="neon-drift" aria-labelledby="nd-title">
+      <h2 id="nd-title">Neon Drift — Review</h2>
+      <img src="https://via.placeholder.com/800x350?text=Neon+Drift" alt="Neon Drift cover art" />
+      <p><strong>Score:</strong> 7.9 / 10</p>
+
+      <h3>Highlights</h3>
+      <ol>
+        <li>Fast, satisfying handling</li>
+        <li>Strong soundtrack that enhances gameplay</li>
+        <li>Limited single-player progression loop</li>
+      </ol>
+      <p class="muted">Platform: PC & consoles. Best enjoyed with friends in split-screen or online.</p>
+    </section>
+
+    <section id="garden-keepers" aria-labelledby="gk-title">
+      <h2 id="gk-title">Garden Keepers — Review</h2>
+      <img src="https://via.placeholder.com/800x350?text=Garden+Keepers" alt="Garden Keepers cover art" />
+      <p><strong>Score:</strong> 8.1 / 10</p>
+
+      <h3>Why Play?</h3>
+      <p>Co-op focused, relaxing tasks, and surprising depth once you dig into the crafting systems.</p>
+
+      <h3>Multimedia — Dev Interview Clip</h3>
+      <!-- Embedded YouTube: replace the video id with a real one if you prefer -->
+      <div class="video-wrapper" aria-hidden="false">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/M7lc1UVf-VE" title="Developer discussion clip" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year-reviews"></span> Pixel Pulse</p>
+      <p class="small">Podcast & video content embedded with permission from creators where required.</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year-reviews').textContent = new Date().getFullYear();</script>
+</body>
+</html>
